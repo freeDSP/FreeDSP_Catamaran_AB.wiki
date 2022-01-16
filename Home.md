@@ -3,7 +3,7 @@ Welcome to the FreeDSP_Catamaran_AB wiki!
 # Overview
 FreeDSP Catamaran A/B board is a DSP board that uses ADAU1701. A mono construction board enables to the improvement of the sound performance and programmable size of the DSP process.
 
-#Features
+# Features
 * 1in4out RCA jacks on each PCB (2 boards requires for stereo use)
 * High-Performance Differential monaural ADAU1701 ADC circuit
 * GND lift-able Differential RCA-pin Input circuit
