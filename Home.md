@@ -3,6 +3,12 @@ Welcome to the FreeDSP_Catamaran_AB wiki!
 # Overview
 FreeDSP Catamaran A/B board is a DSP board that uses ADAU1701. A mono construction board enables to the improvement of the sound performance and programmable size of the DSP process.
 
+Ordinary ADC-DAC Overall Distortion:
+![Single End Ordinary ADAU1701 ADC](https://github.com/freeDSP/FreeDSP_Catamaran_AB/blob/main/Photo/0v21_SIngleEnd-ADC_THD.png)
+
+FreeDSP Catamaran A/B Differential ADC-DAC Overall Distortion:
+![FreeDSP Catamaran A/B ADC to DAC DIstortion](https://github.com/freeDSP/FreeDSP_Catamaran_AB/blob/main/Photo/0v21_Differential-ADC_THD.png) 
+
 # Design Concepts
 This project will be sticking to the following concepts.
 * Use the ADAU1701 embedded codecs.
