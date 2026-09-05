@@ -1,4 +1,4 @@
-Welcome to the FreeDSP_Catamaran_AB wiki!
+# Welcome to the FreeDSP_Catamaran_AB wiki!
 ![Stereo Image](https://github.com/freeDSP/FreeDSP_Catamaran_AB/blob/main/Photo/FreeDSP_CatamaranStackedImage.jpg)
 # Overview
 FreeDSP Catamaran A/B board is a DSP board that uses ADAU1701. A mono construction board enables high cross-talk performance, drastically improves the ADC's sound performance, 3dB SNR improvement, and increases the programmable size of the DSP process.
