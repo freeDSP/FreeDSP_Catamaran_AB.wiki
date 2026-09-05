@@ -27,4 +27,4 @@ There are two ways to complete the interlink connection.
 You need to 180 degrees turn the J3 pin-socket on the Left channel board.  
 
 ### 2. Using a special flip-cross-connected ribbon cable.   
-J3 pin-socket can be mounted normally on both boards.
+Use a reverse-order connected cable. J3 pin-socket can be mounted normally on both boards.
