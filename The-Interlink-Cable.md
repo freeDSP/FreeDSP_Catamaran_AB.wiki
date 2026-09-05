@@ -4,7 +4,7 @@ The interlink cable enables 8-slot TDM communication between the two boards.  Yo
   
 ## Construction
 The J3 header has outputs on the odd side and Inputs on the even side.  
-### ODD SIDE  
+### J3 ODD SIDE  
 |(L) Normal|(R) Reversed|Signal|
 |------|--------|------|
 |1|10|TDM SEND DATA OUT|
@@ -13,7 +13,7 @@ The J3 header has outputs on the odd side and Inputs on the even side.
 |7|4|BCLK SEND OUT|
 |9|2|TDM SEND SYNC OUT|  
    
-### EVEN SIDE  
+### J3 EVEN SIDE  
 |(L) Normal|(R) Reversed|Signal|
 |------|--------|------|
 |2|9|TDM RECIEVE DATA IN|
