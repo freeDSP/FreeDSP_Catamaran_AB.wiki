@@ -16,11 +16,11 @@ The J3 header has outputs on the odd side and Inputs on the even side.
 ### J3 EVEN SIDE  
 |(L) Normal|(R) Reversed|Signal|
 |------|--------|------|
-|2|9|TDM RECIEVE DATA IN|
-|4|7|MCLK IN|
+|2|9|TDM RECIEVE SYNC IN|
+|4|7|RECIEVE BCLK IN|
 |6|5|TDM LINK ENABLEn|
-|8|3|RECIEVE BCLK IN|
-|10|1|TDM RECIEVE SYNC IN|  
+|8|3|EXTERNAL MCLK IN|
+|10|1|TDM RECIEVE-DATA IN|  
   
 There are two ways to complete the interlink connection.  
 ### 1. Using a normally connected ribbon cable.
