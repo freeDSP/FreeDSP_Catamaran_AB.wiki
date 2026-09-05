@@ -46,6 +46,9 @@ This project will be sticking to the following concepts.
 # Technical Design Topics
 The audio input circuit uses OPA1632 for high-quality fully-balanced differential input and ADC driver. Two ADCs are driven with inverted signals to eliminate their non-linear characteristics. As a result of this, Odd order harmonics were reduced drastically. Additionally, it decreases the noise floor by 3dB. Substructing two ADCs data in the digital domain accumulates the differential ADC performances.
 The output stage has GND shiftable (within the power supply voltage) circuitry called as "Differential RCA Outputs". This supports using multiple power amplifiers which have some different GND levels each. An optional balanced output board design is provided for XLR input provided amplifier users.
+
+### [The Interlink Cable](https://github.com/freeDSP/FreeDSP_Catamaran_AB/wiki/The-Interlink-Cable) 
+
 A TDM-Interlink enables transmitting and receiving 8-Channel data between the boards. So you can feed Audio-data, POT position, DSP parameter, or GPIO status information to another board.
 Dual-mono construction enables higher stereo separation and double-sized DSP processing steps. So you can use 192kHz or 96KHz fs settings easily.
 
