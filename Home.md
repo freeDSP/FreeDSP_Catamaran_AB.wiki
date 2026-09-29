@@ -52,9 +52,10 @@ The output stage has GND shiftable (within the power supply voltage) circuitry c
 A TDM-Interlink enables transmitting and receiving 8-Channel data between the boards. So you can feed audio data, POT position, DSP parameter, or GPIO status information to another board.
 Dual-mono construction enables higher stereo separation and double-sized DSP processing steps. So you can use 192kHz or 96KHz fs settings easily.
 
-Here is 4-way Powered Crossover Channel Divider.  
-[Measurement data. (Fs=86kHz)]
-<img width="975" height="641" alt="FreqResp4wayCD" src="https://github.com/user-attachments/assets/c252307d-bf0e-45bb-9b08-65547e0b6432")
+Here is 4-way Crossover Channel Divider Frequency Reponse  
+<img width="975" height="641" alt="FreqResp4wayCD" src="https://github.com/user-attachments/assets/b085b997-9d6b-4b87-97ab-d7e765fc30e3" />
+
+(https://github.com/user-attachments/assets/c252307d-bf0e-45bb-9b08-65547e0b6432)
 
 I hope you can enjoy high-quality embedded audio codecs on ADAU1701 as well.
 
